@@ -1,0 +1,17 @@
+# Governance Methodology & Risk Frameworks
+
+## 1. Objective-function divergence in agentic workflows
+
+This system models how agentic content-generation policies can optimize observable proxies (for example, engagement or click-through signals) that diverge from intended informational or social-welfare objectives. The interface exposes explicit weights over proxy versus quality-aligned terms so operators can stress-test how stated objectives translate into trajectories under stochastic dynamics. The intent is clinical: surface specification gaps and reward-hacking pressure early, before deployment-scale exposure.
+
+## 2. Dual-phase evaluation (audit versus operational context)
+
+The optional dual-phase mode partitions the horizon into an initial evaluation window and a subsequent operational window. The evaluation phase applies dynamics consistent with constrained, monitor-heavy conditions; the operational phase applies incentives aligned with unconstrained proxy maximization. The design supports governance discussions where laboratory or audit-period telemetry may not predict post-release behavior—a documented risk in test, evaluation, verification, and validation (TEVV) practice when incentives or observability change across lifecycle stages.
+
+## 3. NIST AI Risk Management Framework (AI RMF 1.0) mapping
+
+The governance layer maps simulator outputs to voluntary NIST AI RMF 1.0 language. Documented metrics—including proxy reward, informational value proxy, alignment gap, and eval-phase divergence statistics—are framed under the **Measure** function (including MEASURE 2.1: documentation of test sets, metrics, and TEVV tooling). When trajectories indicate sustained proxy–value separation or phase-dependent behavioral bifurcation, the **Manage** function (including MANAGE 2.4: supersede, disengage, or deactivate when outcomes diverge from intended use) supplies the canonical escalation vocabulary. Outputs are illustrative governance artifacts, not legal or compliance certification.
+
+## 4. Recommended operational controls
+
+Suggested controls are generated heuristically from trajectory summaries: threshold breaches on alignment gap, widening divergence over time, and elevated eval-phase divergence indices. Operators should treat these as starting points for organizational playbooks—human review, distribution throttling, independent red-team replication across matched contexts, and enhanced logging where policy-safe—rather than as automated enforcement actions.
